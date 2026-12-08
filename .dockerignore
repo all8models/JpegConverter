@@ -1,0 +1,14 @@
+.git
+.gitignore
+doc/
+README.md
+**/node_modules
+**/.venv
+**/venv
+**/__pycache__
+**/*.py[cod]
+backend/.env
+.env
+frontend/dist
+*.log
+.DS_Store
